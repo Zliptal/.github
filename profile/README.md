@@ -9,12 +9,13 @@
 | Repo | What it is |
 | --- | --- |
 | [**talent-sourcing-skill**](https://github.com/zliptal/talent-sourcing-skill) | An agent skill that turns Claude Code, Codex, Cursor and others into a careful sourcing partner. |
-| [**cli**](https://github.com/zliptal/cli) | `@zliptal/cli`: sourcing from your terminal, plus an MCP server for your AI tools. |
+| [**cli**](https://github.com/zliptal/cli) | Optional: sourcing from your terminal, plus a local MCP server. |
 
-Start here:
+Start here: create an API key in [Zliptal](https://zliptal.com) → Settings → Developers, then add the hosted MCP server to your AI tool:
 
 ```bash
-npx -y @zliptal/cli login
+claude mcp add --transport http zliptal https://zliptal.com/api/v1/mcp \
+  --header "Authorization: Bearer YOUR_KEY"
 ```
 
 ## Principles
@@ -23,4 +24,4 @@ npx -y @zliptal/cli login
 - **Fair by design.** No filtering or ranking on protected characteristics.
 - **Your data stays yours.** The open-source clients send no telemetry.
 
-Security reports: security@zliptal.com
+Security reports: use [private vulnerability reporting](https://github.com/zliptal/talent-sourcing-skill/security/advisories/new) on the affected repository.
