@@ -9,7 +9,6 @@
 | Repo | What it is |
 | --- | --- |
 | [**talent-sourcing-skill**](https://github.com/zliptal/talent-sourcing-skill) | An agent skill that turns Claude Code, Codex, Cursor and others into a careful sourcing partner. |
-| [**cli**](https://github.com/zliptal/cli) | Optional: sourcing from your terminal, plus a local MCP server. |
 
 Start here: create an API key in [Zliptal](https://zliptal.com) → Settings → Developers, then add the hosted MCP server to your AI tool:
 
